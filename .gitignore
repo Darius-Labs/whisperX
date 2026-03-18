@@ -177,3 +177,5 @@ temp.py
 *.tsv
 *.txt
 *.vtt
+
+.DS_Store
